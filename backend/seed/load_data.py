@@ -6,7 +6,7 @@ try:
     conn = pymysql.connect(
         host="localhost",
         user="root",
-        password="Apeksha_2004",  # ← replace with your actual MySQL password
+        password="Aliyabh2004",  # ← replace with your actual MySQL password
         database="security_model"
     )
     cursor = conn.cursor()
